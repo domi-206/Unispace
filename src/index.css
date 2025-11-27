@@ -1,0 +1,14 @@
+/* src/index.css or src/App.css */
+
+@import "tailwindcss";
+
+/* Your custom styles below */
+
+
+  @tailwindcss base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background-light dark:bg-background-dark font-sans text-secondary dark:text-dark-text;
+} 
